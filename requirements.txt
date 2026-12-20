@@ -1,0 +1,10 @@
+# Python packages used in the notebooks (Microsoft Fabric runtime, Python 3.x).
+# PySpark and Delta Lake are provided by the Fabric Spark runtime, so they are not listed.
+pandas
+numpy
+scipy
+scikit-learn
+lightgbm
+shap
+mlflow
+matplotlib
